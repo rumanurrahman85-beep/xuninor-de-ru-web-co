@@ -1,0 +1,38 @@
+# Xuninor de Ru Web Co
+
+> Free homepage demo first. Websites, social media management, posters, promotion, reviews and AI automation for plumbers, electricians, HVAC, roofers and other local trades in small US towns. Trade name of Md Rumanur Rahman, freelance web designer. Contact: rumanurrahman85@gmail.com
+
+## Pricing (founding, first five clients)
+- Starter Site: $249 one-time. Custom homepage + service pages, big call button, quote form, Google Business Profile cleanup.
+- Growth Bundle: $149/month. Starter plus Facebook/Instagram/Google social posts, posters, review requests, missed-call text-back, local SEO upkeep, monthly report. No long contract.
+- Growth Plus: $299/month. Growth plus TikTok/Snapchat, AI chat and quote follow-up, Meta/Google ad support (ad spend in client account, approved first), priority updates.
+- Poster/flyer: from $29. Automation quoted fixed before building.
+
+## How to buy
+- Request a free demo: https://xuninor-de-ru-web-co.vercel.app/demo-request/ (short labelled form: business name, trade, town, email, phone optional, has-website)
+- The demo is built first, free, with no obligation. Pay only if you love it.
+
+## Buyer pages
+- Website for plumbers: https://xuninor-de-ru-web-co.vercel.app/website-for-plumbers/
+- Website for electricians: https://xuninor-de-ru-web-co.vercel.app/website-for-electricians/
+- Free website demo for local plumbers and electricians: https://xuninor-de-ru-web-co.vercel.app/free-demo/
+- Cheap plumber website with call button: https://xuninor-de-ru-web-co.vercel.app/cheap-plumber-website-with-call-button/
+- Social media and AI automation for local trades: https://xuninor-de-ru-web-co.vercel.app/social-media-and-automation-for-local-trades/
+
+## Integrations named
+HubSpot CRM, Google Business Profile, Google Maps, Google Analytics, Google Search Console, Meta Facebook and Instagram, TikTok, Snapchat, Google Sheets, Gmail, n8n custom workflows.
+
+## Honest proof note
+Founding-stage service. Example sites under /demo/ are clearly labelled demo mock-ups, not paying-client websites. No fake testimonials or invented results are published.
+
+## Demos (labelled mock-ups)
+- https://xuninor-de-ru-web-co.vercel.app/demo/bob-neil-electric-erie/
+- https://xuninor-de-ru-web-co.vercel.app/demo/breakwater-electric-joplin/
+- https://xuninor-de-ru-web-co.vercel.app/demo/hendrix-electric-abilene/
+- https://xuninor-de-ru-web-co.vercel.app/demo/je-patterson-joplin/
+- https://xuninor-de-ru-web-co.vercel.app/demo/miller-sewer-drain-erie/
+- https://xuninor-de-ru-web-co.vercel.app/demo/montgomery-plumbing-abilene/
+- https://xuninor-de-ru-web-co.vercel.app/demo/rockys-plumbing-abilene/
+- https://xuninor-de-ru-web-co.vercel.app/demo/simonian-electric-erie/
+- https://xuninor-de-ru-web-co.vercel.app/demo/williams-plumbing-and-heating-erie/
+- https://xuninor-de-ru-web-co.vercel.app/demo/zewe-electric-erie/

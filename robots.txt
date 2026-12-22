@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xuninor-de-ru-web-co.vercel.app/sitemap.xml
